@@ -1,5 +1,7 @@
 # Briverba
 
+[Read in English](README.en.md)
+
 Briverba es una app para Android que sirve para guardar notas, ideas, frases o palabras, unirlas entre sí como en un mapa y repasarlas un poco cada día para no olvidarlas.
 
 Está en Google Play desde noviembre de 2026.
@@ -42,7 +44,3 @@ Briverba es un producto que se vende, por eso el código de la app no está publ
 Fredy Alexander Adarve, Medellín, Colombia.
 
 alexanderadarve1203@gmail.com
-
----
-
-**In English:** Briverba is an Android app to save notes, ideas and words, connect them like a map and review them a little every day. It is built with Unity 6 and C#, with Java plugins for Google Play Billing and other Android features, and it is available in 9 languages on Google Play.
